@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMate AI - Travel Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">✈ TripMate <span>AI</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#planner">Plan Trip</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">YOUR PERSONAL AI TRAVEL ASSISTANT</p>
+
+            <h1>Explore the world.<br>
+                <span>Plan your journey with AI.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover destinations and create personalized travel itineraries
+                tailored to your budget, interests and travel style.
+            </p>
+
+            <a href="#planner" class="hero-button">Plan My Trip →</a>
+        </div>
+    </section>
+
+    <section class="planner-section" id="planner">
+
+        <div class="section-heading">
+            <p class="tagline">SMART TRAVEL PLANNING</p>
+            <h2>Create Your Perfect Trip</h2>
+            <p>Tell us about your trip and let AI plan your journey.</p>
+        </div>
+
+        <div class="planner-card">
+
+            <form id="tripForm">
+
+                <div class="form-group">
+                    <label for="destination">Destination</label>
+                    <input
+                        type="text"
+                        id="destination"
+                        placeholder="Where do you want to go? e.g. Manali"
+                        required
+                    >
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="duration">Trip Duration (Days)</label>
+                        <input
+                            type="number"
+                            id="duration"
+                            min="1"
+                            max="14"
+                            placeholder="e.g. 3"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Total Budget (₹)</label>
+                        <input
+                            type="number"
+                            id="budget"
+                            min="0"
+                            placeholder="e.g. 10000"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Interests</label>
+
+                    <div class="interests">
+
+                        <label class="interest-option">
+                            <input type="checkbox" name="interests" value="Nature">
+                            🌿 Nature
+                        </label>
+
+                        <label class="interest-option">
+                            <input type="checkbox" name="interests" value="Adventure">
+                            🏔️ Adventure
+                        </label>
+
+                        <label class="interest-option">
+                            <input type="checkbox" name="interests" value="Food">
+                            🍜 Food
+                        </label>
+
+                        <label class="interest-option">
+                            <input type="checkbox" name="interests" value="History">
+                            🏛️ History
+                        </label>
+
+                        <label class="interest-option">
+                            <input type="checkbox" name="interests" value="Shopping">
+                            🛍️ Shopping
+                        </label>
+
+                        <label class="interest-option">
+                            <input type="checkbox" name="interests" value="Photography">
+                            📸 Photography
+                        </label>
+
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="travelStyle">Travel Style</label>
+
+                    <select id="travelStyle" required>
+                        <option value="">Select travel style</option>
+                        <option value="Relaxed">Relaxed</option>
+                        <option value="Balanced">Balanced</option>
+                        <option value="Packed">Packed</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="preferences">Additional Preferences</label>
+
+                    <textarea
+                        id="preferences"
+                        rows="3"
+                        placeholder="e.g. Vegetarian food, scenic places, less crowded locations..."
+                    ></textarea>
+                </div>
+
+                <button type="submit" id="generateBtn">
+                    ✨ Generate My Itinerary
+                </button>
+
+            </form>
+
+            <div id="loading" class="loading hidden">
+                Creating your personalized trip...
+            </div>
+
+            <div id="result"></div>
+
+        </div>
+
+    </section>
+
+    <section class="about-section" id="about">
+        <h2>Travel Planning, Made Smarter</h2>
+        <p>
+            TripMate AI uses Artificial Intelligence to create personalized
+            travel itineraries based on your destination, budget,
+            interests and preferences.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 TripMate AI | Personalized Travel Itinerary Planner</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
